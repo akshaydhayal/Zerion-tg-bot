@@ -1,0 +1,37 @@
+{
+  "name": "zerion-tg-bot",
+  "version": "1.0.0",
+  "description": "Autonomous Onchain DCA + Rebalance + Consensus Telegram Bot built on Zerion CLI",
+  "main": "dist/bot/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bot/index.js",
+    "dev": "tsx watch src/bot/index.ts",
+    "setup": "tsx scripts/setup.ts",
+    "lint": "tsc --noEmit",
+    "postinstall": "tsx scripts/patch-zerion.ts"
+  },
+  "dependencies": {
+    "@grammyjs/conversations": "^2.0.1",
+    "@open-wallet-standard/core-linux-x64-gnu": "^1.3.2",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.31.0",
+    "mongoose": "^8.4.1",
+    "node-cron": "^3.0.3",
+    "uuid": "^9.0.1",
+    "zerion-cli": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/uuid": "^9.0.8",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "optionalDependencies": {
+    "@open-wallet-standard/core-win32-x64-msvc": "*"
+  }
+}
